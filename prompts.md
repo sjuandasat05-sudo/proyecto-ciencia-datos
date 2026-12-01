@@ -21,12 +21,12 @@
 
 | Campo | Registro |
 | :---- | :---- |
-| Aprendiz |  |
-| Ficha |  |
-| Nombre del proyecto |  |
-| Pregunta analítica |  |
-| URL del repositorio |  |
-| Asistentes de IA usados (nombre y versión o modelo) |  |
+| Aprendiz |  Juan David Salazar Torres|
+| Ficha | 3169901 |
+| Nombre del proyecto | Accidentalidad Vial en Medellin 2015-2019 |
+| Pregunta analítica | ¿En qué meses del año se concentra el mayor número de accidentes de tránsito en Medellín entre 2015 y 2019? |
+| URL del repositorio | https://github.com/sjuandasat05-sudo/proyecto-ciencia-datos.git |
+| Asistentes de IA usados (nombre y versión o modelo) | Claude = Claude Opus 5.5 |
 
 ---
 
