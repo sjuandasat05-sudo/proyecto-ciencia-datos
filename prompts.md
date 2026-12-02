@@ -179,14 +179,22 @@ Responde en una tabla.
 
 | Campo | Registro |
 | :---- | :---- |
-| Herramienta y versión |  |
-| Técnica(s) de prompting |  |
-| Objetivo del prompt |  |
-| Evidencia del resultado |  |
+| Herramienta y versión | Claude Opus 5.5|
+| Técnica(s) de prompting | Tecnica normal |
+| Objetivo del prompt | Ver si habian datos malos y corregir |
+| Evidencia del resultado | Evidencia : ´Accidentalidad_analisis.parquet´ |
 
 &nbsp;
 
 ```
+Como experto en Analisis de datos con Python en Pandas.
+
+Necesito que me des un codigo para poder revisar si quedaron problemas de calidad pendientes en el diccionario de datos de el proyecto "proyecto-ciencias-datos".
+
+Los datos a procesar serian los siguientes variable, descripcion, tipo en pandas, tipo de variable estadistica y unidad
+
+Entregame la respuesta dentro del codigo  para la salida de este:
+Si no hay problemas de calidad: "No hay problemas de calidad" o Si hay problemas de calidad "si hay problemas de calidad".
 
 ```
 
@@ -196,14 +204,19 @@ Responde en una tabla.
 
 | Campo | Registro |
 | :---- | :---- |
-| Herramienta y versión |  |
-| Técnica(s) de prompting |  |
-| Objetivo del prompt |  |
-| Evidencia del resultado |  |
+| Herramienta y versión | Claude Opus 5.5 |
+| Técnica(s) de prompting | Comun y normal  |
+| Objetivo del prompt |Guardar los datos corregidos |
+| Evidencia del resultado | Evidencia : ´Accidentalidad_analisis.parquet´ |
 
 &nbsp;
 
 ```
+Como buen analista de dato en python y pandas.
+
+Dime que cosas se corrigieron.
+
+Escribe los datos que se corrigieron.
 
 ```
 
@@ -236,14 +249,20 @@ Responde en una tabla.
 
 | Campo | Registro |
 | :---- | :---- |
-| Herramienta y versión |  |
-| Técnica(s) de prompting |  |
-| Objetivo del prompt |  |
+| Herramienta y versión | Claude Opus 5.5 |
+| Técnica(s) de prompting | Tecnica comun |
+| Objetivo del prompt | Velidar y verificar actualizacion de datos |
 | Evidencia del resultado |  |
 
 &nbsp;
 
 ```
+
+Como ayudante en analisis de datos.
+
+Mandame un codigo para validar y revisar los datos con shape, dtypes, y info() frente al diccionario de datos.
+
+Enviame un codigo.
 
 ```
 
@@ -293,14 +312,23 @@ Responde en una tabla.
 
 | Campo | Registro |
 | :---- | :---- |
-| Herramienta y versión |  |
-| Técnica(s) de prompting |  |
+| Herramienta y versión | Claude Opus 5.5  |
+| Técnica(s) de prompting | Tecnica de ingenieria de prompt |
 | Objetivo del prompt |  |
-| Evidencia del resultado |  |
+| Evidencia del resultado | Evidencia: "reports/figures/quantitative_summary.png"|
 
 &nbsp;
 
 ```
+Como experto en analisis de datos con python y pandas.
+
+Necesito que analises el siguiente texto y hagas los calculos que pide.
+
+Para cada variable cuantitativa relevante, calcule las medidas de tendencia central (media,
+mediana) y de dispersión (desviación estándar, rango, cuartiles) con describe() y los
+métodos de Pandas.
+
+Entrega la respuesta en un grafico.
 
 ```
 
@@ -310,14 +338,21 @@ Responde en una tabla.
 
 | Campo | Registro |
 | :---- | :---- |
-| Herramienta y versión |  |
-| Técnica(s) de prompting |  |
-| Objetivo del prompt |  |
-| Evidencia del resultado |  |
+| Herramienta y versión | Claude Opus 5.5 |
+| Técnica(s) de prompting | Tecnica normal |
+| Objetivo del prompt | Hacer lo que pide la lectura |
+| Evidencia del resultado | "reports/figures/categorical_frequencies.png" |
 
 &nbsp;
 
 ```
+Como experto en analisis de datos con python y pandas.
+Necesito que analises el siguiente texto y hagas los calculos que pide.
+
+Para cada variable cualitativa relevante, calcule las frecuencias absolutas y relativas con
+value_counts() y value_counts(normalize=True).
+
+Entrega la respuesta en un grafico.
 
 ```
 
@@ -327,14 +362,22 @@ Responde en una tabla.
 
 | Campo | Registro |
 | :---- | :---- |
-| Herramienta y versión |  |
-| Técnica(s) de prompting |  |
-| Objetivo del prompt |  |
+| Herramienta y versión | Claude Opus 5.5 |
+| Técnica(s) de prompting | Tecnica normal |
+| Objetivo del prompt | Mostrar la grafica correspondiente a su tipo |
 | Evidencia del resultado |  |
 
 &nbsp;
 
 ```
+Como experto en analisis de datos con python y pandas.
+
+Represente cada variable con la gráfica que corresponde a su tipo, según la tabla de relación
+que construyó en la EV08.
+
+Procesa los datos basados en la tabla que te pase
+
+Salida grafica
 
 ```
 
