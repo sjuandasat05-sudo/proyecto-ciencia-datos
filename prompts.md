@@ -393,14 +393,20 @@ Salida grafica
 
 | Campo | Registro |
 | :---- | :---- |
-| Herramienta y versión |  |
-| Técnica(s) de prompting |  |
-| Objetivo del prompt |  |
-| Evidencia del resultado |  |
+| Herramienta y versión | Claude Opus 5.5  |
+| Técnica(s) de prompting | Tecnica  normal |
+| Objetivo del prompt | Analizar dos variables cuantitativas: correlación y diagrama de dispersión;|
+| Evidencia del resultado | Imagen 1 : `reports/figures/accidents_vs_victims_scatter.png` 
 
 &nbsp;
 
 ```
+Como un experto en analisis de datos con python y pandas.
+
+Necesito que respondas esta subpregunta con groupby(), agg(), pivot_table():
+
+Imagen 1:  dos variables cuantitativas: correlación y diagrama de dispersión;
+
 
 ```
 
@@ -410,14 +416,19 @@ Salida grafica
 
 | Campo | Registro |
 | :---- | :---- |
-| Herramienta y versión |  |
-| Técnica(s) de prompting |  |
+| Herramienta y versión | Claude Opus 5.5|
+| Técnica(s) de prompting |  Tecnica normal|
 | Objetivo del prompt |  |
-| Evidencia del resultado |  |
+| Evidencia del resultado |  Imagen 2: `reports/figures/boxplots_by_category.png`   |
 
 &nbsp;
 
 ```
+Como un experto en analisis de datos con python y pandas.
+
+Necesito que respondas esta subpregunta con groupby(), agg(), pivot_table():
+
+- una cuantitativa y una cualitativa: boxplot por categoría o barras agrupadas;
 
 ```
 
@@ -427,15 +438,19 @@ Salida grafica
 
 | Campo | Registro |
 | :---- | :---- |
-| Herramienta y versión |  |
-| Técnica(s) de prompting |  |
+| Herramienta y versión | Claude Opus 5.5 |
+| Técnica(s) de prompting | Tecnica normal |
 | Objetivo del prompt |  |
 | Evidencia del resultado |  |
 
 &nbsp;
 
 ```
+Como un experto en analisis de datos con python y pandas.
 
+Necesito que respondas esta subpregunta con groupby(), agg(), pivot_table():
+
+-una variable en el tiempo: gráfico de líneas.
 ```
 
 **Verificación y ajustes:**
