@@ -465,10 +465,10 @@ Necesito que respondas esta subpregunta con groupby(), agg(), pivot_table():
 
 | Campo | Registro |
 | :---- | :---- |
-| Herramienta y versión |  |
-| Técnica(s) de prompting |  |
-| Objetivo del prompt |  |
-| Evidencia del resultado |  |
+| Herramienta y versión | Claude Opus 5.5 |
+| Técnica(s) de prompting |  Tecnica normal|
+| Objetivo del prompt |Crear las graficas de los datos  |
+| Evidencia del resultado | `reports/figures/imagenes.png` |
 
 &nbsp;
 
@@ -522,14 +522,18 @@ Necesito que respondas esta subpregunta con groupby(), agg(), pivot_table():
 
 | Campo | Registro |
 | :---- | :---- |
-| Herramienta y versión |  |
-| Técnica(s) de prompting |  |
+| Herramienta y versión | Claude Opus 5.5 |
+| Técnica(s) de prompting | Tecnicas normal|
 | Objetivo del prompt |  |
-| Evidencia del resultado |  |
+| Evidencia del resultado | Respuesta en el momento  6 del `analytical_report.ipynb`|
 
 &nbsp;
 
 ```
+Basados en el proyecto que hicimos hoy responde:
+
+Responda la pregunta analítica principal en un párrafo, citando los datos que la sustentan
+(valores, porcentajes, comparaciones).
 
 ```
 
@@ -539,14 +543,20 @@ Necesito que respondas esta subpregunta con groupby(), agg(), pivot_table():
 
 | Campo | Registro |
 | :---- | :---- |
-| Herramienta y versión |  |
-| Técnica(s) de prompting |  |
+| Herramienta y versión | Claude Opus 5.5 |
+| Técnica(s) de prompting | Tecnica normal |
 | Objetivo del prompt |  |
-| Evidencia del resultado |  |
+| Evidencia del resultado | Momento 6 de `analytical_report.ipynb` |
 
 &nbsp;
 
 ```
+
+Basados en el trabajo que hicimos hoy responde.
+
+
+Redacte 3 a 5 hallazgos clave. Cada uno debe indicar qué se encontró, con qué evidencia y
+qué implica.
 
 ```
 
@@ -556,14 +566,19 @@ Necesito que respondas esta subpregunta con groupby(), agg(), pivot_table():
 
 | Campo | Registro |
 | :---- | :---- |
-| Herramienta y versión |  |
-| Técnica(s) de prompting |  |
+| Herramienta y versión | Claude Opus 5.5|
+| Técnica(s) de prompting | Tecnica normal |
 | Objetivo del prompt |  |
-| Evidencia del resultado |  |
+| Evidencia del resultado | Momento 6 del `analytical_report.ipynb` |
 
 &nbsp;
 
 ```
+Ahora responde lo siguiente:
+
+
+Proponga al menos 3 recomendaciones accionables que se deriven directamente de los
+hallazgos.
 
 ```
 
@@ -579,7 +594,7 @@ Necesito que respondas esta subpregunta con groupby(), agg(), pivot_table():
 
 | Campo | Registro |
 | :---- | :---- |
-| Herramienta y versión |  |
+| Herramienta y versión | Claude Opus 5.5 |
 | Técnica(s) de prompting |  |
 | Objetivo del prompt |  |
 | Evidencia del resultado |  |
